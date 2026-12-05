@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matchs & Planning — CLOCA Basket Achères</title>
+<meta name="description" content="Planning et résultats des matchs du CLOCA Basket Achères, filtrables par catégorie : U9, U11, U13, U15, U18, Seniors.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="logo">
+      <span class="logo-badge">CA</span>
+      <span class="logo-text">CLOCA BASKET <span>ACHÈRES</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="index.html#equipes">Équipes</a>
+      <a href="index.html#actualites">Actualités</a>
+      <a href="matchs.html" class="active">Matchs</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="index.html#inscription" class="btn-primary btn-small">S'inscrire</a>
+    </div>
+  </nav>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <span class="hero-eyebrow">Saison 2026-2027</span>
+    <h1>Planning & résultats</h1>
+    <p>Tous les matchs de la semaine, filtrables par catégorie. Les convocations des officiels (arbitres, table de marque) sont envoyées par email aux équipes concernées.</p>
+  </div>
+</section>
+
+<div class="filters">
+  <div class="container">
+    <button class="pill active" data-category="Toutes">Toutes</button>
+    <button class="pill" data-category="U9">U9</button>
+    <button class="pill" data-category="U11">U11</button>
+    <button class="pill" data-category="U13">U13</button>
+    <button class="pill" data-category="U15">U15</button>
+    <button class="pill" data-category="U18">U18</button>
+    <button class="pill" data-category="Seniors">Seniors</button>
+  </div>
+</div>
+
+<div class="schedule-wrap">
+  <div class="container">
+    <span class="schedule-count" id="schedule-count">8 match(s) affiché(s)</span>
+    <div id="schedule"><!-- rempli dynamiquement par js/matchs.js --></div>
+  </div>
+</div>
+
+<footer id="contact" class="site-footer">
+  <div class="container">
+    <div class="footer-columns">
+      <div class="footer-col wide">
+        <span class="footer-club-name">CLOCA Basket Achères</span>
+        <p>Section basketball du Club Laïque Omnisports Commune d'Achères (CLOCA), affiliée à la FFBB.</p>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-title">Liens rapides</span>
+        <a href="index.html#equipes">Nos équipes</a>
+        <a href="index.html#actualites">Actualités</a>
+        <a href="matchs.html">Matchs & planning</a>
+        <a href="index.html#inscription">S'inscrire</a>
+      </div>
+      <div class="footer-col wide">
+        <span class="footer-col-title">Accès</span>
+        <span>Gymnase de la Petite Arche<br>Rue de la Picarderie, 78260 Achères</span>
+        <span>RER A — Achères Ville (12 min à pied)</span>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-title">Nous suivre</span>
+        <a href="https://www.facebook.com/CLOCA13SPORTS">Facebook</a>
+        <a href="https://www.instagram.com/clocabasketacheres/">Instagram</a>
+        <a href="mailto:cloca.basket@gmail.com">cloca.basket@gmail.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CLOCA Basket Achères</span>
+      <div class="footer-legal">
+        <a href="#">Mentions légales</a>
+        <a href="#">Politique de confidentialité</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/matchs.js"></script>
+</body>
+</html>
